@@ -1,2 +1,4 @@
 # python_demo
-*Learning Python
+ Learning Python
+ This is a git repo.
+ 
